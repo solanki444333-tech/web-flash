@@ -1,0 +1,542 @@
+[
+ {
+  "id": 1,
+  "name": "Paper cut",
+  "file": "paper-cut.jpg",
+  "light": 0.277
+ },
+ {
+  "id": 2,
+  "name": "Hexagon",
+  "file": "hexagon.jpg",
+  "light": 0.554
+ },
+ {
+  "id": 3,
+  "name": "Watercolor",
+  "file": "watercolor.jpg",
+  "light": 0.856
+ },
+ {
+  "id": 4,
+  "name": "Autumn leaves",
+  "file": "autumn-leaves.jpg",
+  "light": 0.554
+ },
+ {
+  "id": 5,
+  "name": "Red watercolor",
+  "file": "red-watercolor.jpg",
+  "light": 0.66
+ },
+ {
+  "id": 6,
+  "name": "Polygons",
+  "file": "polygons.jpg",
+  "light": 0.535
+ },
+ {
+  "id": 7,
+  "name": "Rusty metal",
+  "file": "rusty-metal.jpg",
+  "light": 0.361
+ },
+ {
+  "id": 8,
+  "name": "Terrazzo",
+  "file": "terrazzo.jpg",
+  "light": 0.451
+ },
+ {
+  "id": 9,
+  "name": "Grainy gradient",
+  "file": "grainy-gradient.jpg",
+  "light": 0.246
+ },
+ {
+  "id": 11,
+  "name": "Pin 1",
+  "file": "pin1.jpg",
+  "light": 0.5
+},
+{
+  "id": 12,
+  "name": "Pin 2",
+  "file": "pin2.jpg",
+  "light": 0.5
+},
+{
+  "id": 13,
+  "name": "Pin 3",
+  "file": "pin3.jpg",
+  "light": 0.5
+},
+{
+  "id": 14,
+  "name": "Pin 4",
+  "file": "pin4.jpg",
+  "light": 0.5
+},
+{
+  "id": 15,
+  "name": "Pin 5",
+  "file": "pin5.jpg",
+  "light": 0.5
+},
+{
+  "id": 16,
+  "name": "Pin 6",
+  "file": "pin6.jpg",
+  "light": 0.5
+},
+{
+  "id": 17,
+  "name": "Pin 7",
+  "file": "pin7.jpg",
+  "light": 0.5
+},
+{
+  "id": 18,
+  "name": "Pin 8",
+  "file": "pin8.jpg",
+  "light": 0.5
+},
+{
+  "id": 19,
+  "name": "Pin 9",
+  "file": "pin9.jpg",
+  "light": 0.5
+},
+{
+  "id": 20,
+  "name": "Pin 10",
+  "file": "pin10.jpg",
+  "light": 0.5
+},
+{
+  "id": 21,
+  "name": "Pin 11",
+  "file": "pin11.jpg",
+  "light": 0.5
+},
+{
+  "id": 22,
+  "name": "Pin 12",
+  "file": "pin12.jpg",
+  "light": 0.5
+},
+{
+  "id": 23,
+  "name": "Pin 13",
+  "file": "pin13.jpg",
+  "light": 0.5
+},
+{
+  "id": 24,
+  "name": "Pin 14",
+  "file": "pin14.jpg",
+  "light": 0.5
+},
+{
+  "id": 25,
+  "name": "Pin 15",
+  "file": "pin15.jpg",
+  "light": 0.5
+},
+{
+  "id": 26,
+  "name": "Pin 16",
+  "file": "pin16.jpg",
+  "light": 0.5
+},
+{
+  "id": 27,
+  "name": "Pin 17",
+  "file": "pin17.jpg",
+  "light": 0.5
+},
+{
+  "id": 28,
+  "name": "Pin 18",
+  "file": "pin18.jpg",
+  "light": 0.5
+},
+{
+  "id": 29,
+  "name": "Pin 19",
+  "file": "pin19.jpg",
+  "light": 0.5
+},
+{
+  "id": 30,
+  "name": "Pin 20",
+  "file": "pin20.jpg",
+  "light": 0.5
+},
+{
+  "id": 31,
+  "name": "Pin 21",
+  "file": "pin21.jpg",
+  "light": 0.5
+},
+{
+  "id": 32,
+  "name": "Pin 22",
+  "file": "pin22.jpg",
+  "light": 0.5
+},
+{
+  "id": 33,
+  "name": "Pin 23",
+  "file": "pin23.jpg",
+  "light": 0.5
+},
+{
+  "id": 34,
+  "name": "Pin 24",
+  "file": "pin24.jpg",
+  "light": 0.5
+},
+{
+  "id": 35,
+  "name": "Pin 25",
+  "file": "pin25.jpg",
+  "light": 0.5
+},
+{
+  "id": 36,
+  "name": "Pin 26",
+  "file": "pin26.jpg",
+  "light": 0.5
+},
+{
+  "id": 37,
+  "name": "Pin 27",
+  "file": "pin27.jpg",
+  "light": 0.5
+},
+{
+  "id": 38,
+  "name": "Pin 28",
+  "file": "pin28.jpg",
+  "light": 0.5
+},
+{
+  "id": 39,
+  "name": "Pin 29",
+  "file": "pin29.jpg",
+  "light": 0.5
+},
+{
+  "id": 40,
+  "name": "Pin 30",
+  "file": "pin30.jpg",
+  "light": 0.5
+},
+{
+  "id": 41,
+  "name": "Pin 31",
+  "file": "pin31.jpg",
+  "light": 0.5
+},
+{
+  "id": 42,
+  "name": "Pin 32",
+  "file": "pin32.jpg",
+  "light": 0.5
+},
+{
+  "id": 43,
+  "name": "Pin 33",
+  "file": "pin33.jpg",
+  "light": 0.5
+},
+{
+  "id": 44,
+  "name": "Pin 34",
+  "file": "pin34.jpg",
+  "light": 0.5
+},
+{
+  "id": 45,
+  "name": "Pin 35",
+  "file": "pin35.jpg",
+  "light": 0.5
+},
+ {
+  "id": 46,
+  "name": "Pin 36",
+  "file": "pin36.jpg",
+  "light": 0.5
+},
+{
+  "id": 47,
+  "name": "Pin 37",
+  "file": "pin37.jpg",
+  "light": 0.5
+},
+{
+  "id": 48,
+  "name": "Pin 38",
+  "file": "pin38.jpg",
+  "light": 0.5
+},
+{
+  "id": 49,
+  "name": "Pin 39",
+  "file": "pin39.jpg",
+  "light": 0.5
+},
+{
+  "id": 50,
+  "name": "Pin 40",
+  "file": "pin40.jpg",
+  "light": 0.5
+},
+{
+  "id": 51,
+  "name": "Pin 41",
+  "file": "pin41.jpg",
+  "light": 0.5
+},
+{
+  "id": 52,
+  "name": "Pin 42",
+  "file": "pin42.jpg",
+  "light": 0.5
+},
+{
+  "id": 53,
+  "name": "Pin 43",
+  "file": "pin43.jpg",
+  "light": 0.5
+},
+{
+  "id": 54,
+  "name": "Pin 44",
+  "file": "pin44.jpg",
+  "light": 0.5
+},
+{
+  "id": 55,
+  "name": "Pin 45",
+  "file": "pin45.jpg",
+  "light": 0.5
+},
+{
+  "id": 56,
+  "name": "Pin 46",
+  "file": "pin46.jpg",
+  "light": 0.5
+},
+{
+  "id": 57,
+  "name": "Pin 47",
+  "file": "pin47.jpg",
+  "light": 0.5
+},
+{
+  "id": 58,
+  "name": "Pin 48",
+  "file": "pin48.jpg",
+  "light": 0.5
+},
+{
+  "id": 59,
+  "name": "Pin 49",
+  "file": "pin49.jpg",
+  "light": 0.5
+},
+{
+  "id": 60,
+  "name": "Pin 50",
+  "file": "pin50.jpg",
+  "light": 0.5
+},
+{
+  "id": 61,
+  "name": "Pin 51",
+  "file": "pin51.jpg",
+  "light": 0.5
+},
+{
+  "id": 62,
+  "name": "Pin 52",
+  "file": "pin52.jpg",
+  "light": 0.5
+},
+{
+  "id": 63,
+  "name": "Pin 53",
+  "file": "pin53.jpg",
+  "light": 0.5
+},
+{
+  "id": 64,
+  "name": "Pin 54",
+  "file": "pin54.jpg",
+  "light": 0.5
+},
+{
+  "id": 65,
+  "name": "Pin 55",
+  "file": "pin55.jpg",
+  "light": 0.5
+},
+{
+  "id": 66,
+  "name": "Pin 56",
+  "file": "pin56.jpg",
+  "light": 0.5
+},
+{
+  "id": 67,
+  "name": "Pin 57",
+  "file": "pin57.jpg",
+  "light": 0.5
+},
+{
+  "id": 68,
+  "name": "Pin 58",
+  "file": "pin58.jpg",
+  "light": 0.5
+},
+{
+  "id": 69,
+  "name": "Pin 59",
+  "file": "pin59.jpg",
+  "light": 0.5
+},
+{
+  "id": 70,
+  "name": "Pin 60",
+  "file": "pin60.jpg",
+  "light": 0.5
+},
+{
+  "id": 71,
+  "name": "Pin 61",
+  "file": "pin61.jpg",
+  "light": 0.5
+},
+ {
+  "id": 72,
+  "name": "Pin 62",
+  "file": "pin62.jpg",
+  "light": 0.5
+},
+{
+  "id": 73,
+  "name": "Pin 63",
+  "file": "pin63.jpg",
+  "light": 0.5
+},
+{
+  "id": 74,
+  "name": "Pin 64",
+  "file": "pin64.jpg",
+  "light": 0.5
+},
+{
+  "id": 75,
+  "name": "Pin 65",
+  "file": "pin65.jpg",
+  "light": 0.5
+},
+{
+  "id": 76,
+  "name": "Pin 66",
+  "file": "pin66.jpg",
+  "light": 0.5
+},
+{
+  "id": 77,
+  "name": "Pin 67",
+  "file": "pin67.jpg",
+  "light": 0.5
+},
+{
+  "id": 78,
+  "name": "Pin 68",
+  "file": "pin68.jpg",
+  "light": 0.5
+},
+{
+  "id": 79,
+  "name": "Pin 69",
+  "file": "pin69.jpg",
+  "light": 0.5
+},
+{
+  "id": 80,
+  "name": "Pin 70",
+  "file": "pin70.jpg",
+  "light": 0.5
+},
+{
+  "id": 81,
+  "name": "Pin 71",
+  "file": "pin71.jpg",
+  "light": 0.5
+},
+{
+  "id": 82,
+  "name": "Pin 72",
+  "file": "pin72.jpg",
+  "light": 0.5
+},
+{
+  "id": 83,
+  "name": "Pin 73",
+  "file": "pin73.jpg",
+  "light": 0.5
+},
+{
+  "id": 84,
+  "name": "Pin 74",
+  "file": "pin74.jpg",
+  "light": 0.5
+},
+{
+  "id": 85,
+  "name": "Pin 75",
+  "file": "pin75.jpg",
+  "light": 0.5
+},
+{
+  "id": 86,
+  "name": "Pin 76",
+  "file": "pin76.jpg",
+  "light": 0.5
+},
+{
+  "id": 87,
+  "name": "Pin 77",
+  "file": "pin77.jpg",
+  "light": 0.5
+},
+{
+  "id": 88,
+  "name": "Pin 78",
+  "file": "pin78.jpg",
+  "light": 0.5
+},
+{
+  "id": 89,
+  "name": "Pin 79",
+  "file": "pin79.jpg",
+  "light": 0.5
+},
+{
+  "id": 90,
+  "name": "Pin 80",
+  "file": "pin80.jpg",
+  "light": 0.5
+},
+{
+  "id": 91,
+  "name": "Pin 81",
+  "file": "pin81.jpg",
+  "light": 0.5
+}
+]
