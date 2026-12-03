@@ -1,6 +1,7 @@
-## STRIP {"t":"Explain simply","p":"Explain this in simple words with one everyday example."}
-## STRIP {"t":"Memory trick","p":"Give me a short mnemonic or memory trick to remember this."}
-## STRIP Quiz me | Ask me 3 short quiz questions on this topic.
-Ask them one at a time and wait for my answer.
-Tell me if I was right before moving on.
-## STRIP Why does it matter? | Explain why this matters and where it is used in real life.
+## STRIP Additional Info | इस विषय से संबंधित केवल सबसे महत्वपूर्ण और परीक्षा-उपयोगी जानकारी दें। 
+नियम:
+1. भाषा सरल और स्पष्ट हिंदी रखें।
+2. जानकारी को छोटे बुलेट पॉइंट्स (•) में संक्षेप में लिखें (अनावश्यक विस्तार न करें)।
+3. प्रत्येक बिंदु में मुख्य विषय/शीर्षक लिखकर कोलन (:) के बाद तथ्य लिखें (जैसे- कारण:, वर्ष:, मुख्य व्यक्ति:, विशेष तथ्य:)।
+4. पूरा उत्तर केवल एक 'कॉपी करने योग्य कोड ब्लॉक' (Code Block) के अंदर ही दें, बाहर कुछ न लिखें।
+5. केवल विश्वसनीय श्रोतों से जानकारी साझा करे।
