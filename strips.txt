@@ -1,0 +1,4 @@
+## STRIP {"t":"Explain simply","p":"Explain this in simple words with one everyday example."}
+## STRIP {"t":"Memory trick","p":"Give me a short mnemonic or memory trick to remember this."}
+## STRIP {"t":"Why does it matter?","p":"Explain why this matters and where it is used in real life."}
+## STRIP Quiz me | Ask me 3 short quiz questions on this topic, one at a time, and wait for my answers.
