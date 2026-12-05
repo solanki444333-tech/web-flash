@@ -5,3 +5,6 @@
 3. प्रत्येक बिंदु में मुख्य विषय/शीर्षक लिखकर कोलन (:) के बाद तथ्य लिखें (जैसे- कारण:, वर्ष:, मुख्य व्यक्ति:, विशेष तथ्य:)।
 4. पूरा उत्तर केवल एक 'कॉपी करने योग्य कोड ब्लॉक' (Code Block) के अंदर ही दें, बाहर कुछ न लिखें।
 5. केवल विश्वसनीय श्रोतों से जानकारी साझा करे।
+
+## STRIP Vocab Example| please generate few real word uses example of the word. include hindi meanings of hard/complicated terms in brackets where needed.
+keep response in plain text format and in single code block to copy.
