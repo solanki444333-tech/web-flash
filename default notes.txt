@@ -4,5 +4,9 @@ Start each note with: ## note Title
 ## note How to add default notes
 Write your note under its title line. It can run over many lines.
 
+## note This is another note
+This is just for testing purpose.
+This note is expanded in multiple lines.
+
 Add the next note with another "## note" line.
 These notes are read only in the app, with a Copy button.
