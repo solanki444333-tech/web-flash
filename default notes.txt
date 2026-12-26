@@ -1,0 +1,8 @@
+Lines above the first "## note" line are ignored.
+Start each note with: ## note Title
+
+## note How to add default notes
+Write your note under its title line. It can run over many lines.
+
+Add the next note with another "## note" line.
+These notes are read only in the app, with a Copy button.
